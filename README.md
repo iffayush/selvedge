@@ -226,6 +226,7 @@ Gemini is instructed never to invent employers, titles, dates, degrees, numbers 
 |---|---|---|
 | **Unconfirmed skills** | Job keywords that appear in the tailored version but weren't in your original and weren't ticked by you | *"pandas, scikit-learn"* added to a Python bullet |
 | **Changed numbers** | Any figure that doesn't match your original | *"~70%"* quietly becoming *"~54%"* |
+| **Headline title** | A headline title your original doesn't show, such as the target role you've never held | *"Senior Data Analyst"* when your titles are Data Analyst and Junior Analyst |
 | **Placeholders** | `[X%]`, `[number]` and similar, where a metric would help but you didn't give one | Saving is blocked until you fill them in or delete them |
 Two more safeguards work alongside them:
 

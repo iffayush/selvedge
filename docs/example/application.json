@@ -341,8 +341,8 @@
   "changes": [
     {
       "section": "Headline & Summary",
-      "what": "Reframed headline to Senior Data Analyst and targeted summary around retail analytics, SQL extraction, A/B testing, and stakeholder presentation.",
-      "why": "Aligns the candidate directly with the core requirements of the Senior Data Analyst position at Lumen Analytics."
+      "what": "Kept the headline title as Data Analyst, the title she holds, led it with SQL, Python and Tableau, and targeted the summary around retail analytics, SQL extraction, A/B testing, and stakeholder presentation.",
+      "why": "Aligns the candidate with the core requirements of the Senior Data Analyst position at Lumen Analytics without claiming a title she has not held."
     },
     {
       "section": "Skills",
@@ -869,7 +869,7 @@
         "id": "length",
         "label": "Length",
         "status": "pass",
-        "detail": "285 words.",
+        "detail": "284 words.",
         "weight": 1
       },
       {
@@ -943,8 +943,8 @@
   },
   "company": "Lumen Analytics",
   "jobTitle": "Senior Data Analyst",
-  "date": "2026-11-24",
-  "savedAt": "2026-11-24T13:19:59.843Z",
+  "date": "2026-12-12",
+  "savedAt": "2026-12-12T12:56:04.905Z",
   "files": {
     "resumePdf": "Priya_Sharma_Senior_Data_Analyst_Resume.pdf",
     "jobDescription": "job-description.txt",

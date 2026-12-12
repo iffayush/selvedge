@@ -634,7 +634,7 @@
   "tailored": {
     "resume": {
       "name": "Priya Sharma",
-      "headline": " Senior Data Analyst | SQL, Python, Tableau",
+      "headline": "Data Analyst | SQL, Python, Tableau",
       "contact": [
         "priya.sharma@example.com",
         "+91 98765 43210",
@@ -735,8 +735,8 @@
     "changes": [
       {
         "section": "Headline & Summary",
-        "what": "Reframed headline to Senior Data Analyst and targeted summary around retail analytics, SQL extraction, A/B testing, and stakeholder presentation.",
-        "why": "Aligns the candidate directly with the core requirements of the Senior Data Analyst position at Lumen Analytics."
+        "what": "Kept the headline title as Data Analyst, the title she holds, led it with SQL, Python and Tableau, and targeted the summary around retail analytics, SQL extraction, A/B testing, and stakeholder presentation.",
+        "why": "Aligns the candidate with the core requirements of the Senior Data Analyst position at Lumen Analytics without claiming a title she has not held."
       },
       {
         "section": "Skills",

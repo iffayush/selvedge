@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
   termRegex, matchKeywords, keywordCoverage, formatChecks, formatScore, computeScores,
-  resumeToText, findPlaceholders, statementLines, hasMetric, unconfirmedAdditions,
+  resumeToText, findPlaceholders, statementLines, hasMetric, unconfirmedAdditions, headlineTitle,
 } from '../lib/ats.js';
 
 test('keyword regex handles tech names with symbols', () => {
@@ -120,4 +120,21 @@ test('multi-word skills already described in the original are not flagged; inven
   const original = 'Data analyst. Ran A/B tests for retail teams using Python and Tableau.';
   const tailored = 'Data Analysis expert. A/B testing for retail domain knowledge. Used pandas, scikit-learn and Power BI.';
   assert.deepEqual(unconfirmedAdditions(original, tailored, keywords, []), ['pandas', 'scikit-learn', 'Power BI']);
+});
+
+test('a headline title the candidate never held is flagged', () => {
+  const original = 'Priya Sharma\nData Analyst | Northwind Retail | Jan 2022 – Present\nJunior Analyst | Contoso Logistics';
+  assert.equal(headlineTitle(original, { headline: ' Senior Data Analyst | SQL, Python, Tableau' }), 'Senior Data Analyst');
+  assert.equal(headlineTitle(original, { headline: 'Data Analyst | SQL, Python, Tableau' }), '');
+  assert.equal(headlineTitle(original, { headline: 'data analyst' }), '');
+  assert.equal(headlineTitle(original, { headline: 'Junior  Analyst | Excel' }), '');
+  assert.equal(headlineTitle(original, { headline: 'Analytics Engineer' }), 'Analytics Engineer');
+  assert.equal(headlineTitle(original, { headline: '' }), '');
+  assert.equal(headlineTitle(original, {}), '');
+});
+
+test('a headline title must match whole words, not part of a longer title', () => {
+  assert.equal(headlineTitle('Senior Data Analyst at Acme', { headline: 'Data Analyst | SQL' }), '');
+  assert.equal(headlineTitle('Data Analysts team member', { headline: 'Data Analyst | SQL' }), 'Data Analyst');
+  assert.equal(headlineTitle('Front-end Developer', { headline: 'Front end Developer | React' }), '');
 });

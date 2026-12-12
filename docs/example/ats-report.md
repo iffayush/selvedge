@@ -1,6 +1,6 @@
 # ATS report: Senior Data Analyst at Lumen Analytics
 
-Saved 2026-11-24 · analysed with gemini-3.6-flash
+Saved 2026-12-12 · analysed with gemini-3.6-flash
 
 ## Scores
 
@@ -20,7 +20,7 @@ Shortlist confidence is **High** (78/100).
 - ✅ **Phone number**: Found a phone number.
 - ✅ **LinkedIn profile**: Found a LinkedIn URL.
 - ✅ **Standard section headings**: Found: summary, skills, experience, projects, education, certifications.
-- ✅ **Length**: 285 words.
+- ✅ **Length**: 284 words.
 - ✅ **Quantified achievements**: 6 of 8 bullets include a number (75%). Aim for 40% or more.
 - ✅ **Bullets start with action verbs**: 7 of 8 bullets start with an action verb (88%).
 - ✅ **No first-person pronouns**: Bullets avoid "I", "me" and "my".
@@ -103,6 +103,6 @@ Create a Streamlit or Tableau dashboard integrated with a Python backend that ru
 
 ## What was changed in the tailored resume
 
-- **Headline & Summary:** Reframed headline to Senior Data Analyst and targeted summary around retail analytics, SQL extraction, A/B testing, and stakeholder presentation. (Aligns the candidate directly with the core requirements of the Senior Data Analyst position at Lumen Analytics.)
+- **Headline & Summary:** Kept the headline title as Data Analyst, the title she holds, led it with SQL, Python and Tableau, and targeted the summary around retail analytics, SQL extraction, A/B testing, and stakeholder presentation. (Aligns the candidate with the core requirements of the Senior Data Analyst position at Lumen Analytics without claiming a title she has not held.)
 - **Skills:** Added confirmed skill Snowflake and explicitly highlighted Statistics from education context. (Directly matches key target keywords requested by the job description while strictly adhering to confirmed skills.)
 - **Experience:** Enhanced action verbs and incorporated retail context into Northwind Retail and Contoso Logistics bullet points. (Emphasizes relevant domain expertise and analytical methodologies to match the target job description.)

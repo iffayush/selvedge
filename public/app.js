@@ -47,6 +47,7 @@ function freshState() {
     placeholdersFound: [],
     unconfirmed: [],
     changedNumbers: [],
+    headlineTitle: '',
     pdfInfo: null,
     recheck: null,
     savedDir: null,
@@ -379,6 +380,8 @@ async function analyze() {
     scoresAfter: null,
     placeholdersFound: [],
     unconfirmed: [],
+    changedNumbers: [],
+    headlineTitle: '',
     recheck: null,
     savedDir: null,
     stale: false,
@@ -702,6 +705,7 @@ async function tailor() {
   state.placeholdersFound = r.placeholdersFound;
   state.unconfirmed = r.unconfirmed || [];
   state.changedNumbers = r.changedNumbers || [];
+  state.headlineTitle = r.headlineTitle || '';
   state.pdfInfo = r.pdf || null;
   state.recheck = null;
   state.savedDir = null;
@@ -740,6 +744,7 @@ async function rescore() {
     state.placeholdersFound = r.placeholdersFound;
     state.unconfirmed = r.unconfirmed || [];
     state.changedNumbers = r.changedNumbers || [];
+    state.headlineTitle = r.headlineTitle || '';
     state.pdfInfo = r.pdf || null;
     persist();
     renderPageFit();
@@ -899,11 +904,17 @@ function renderPageFit() {
 function renderAdditionsAlert() {
   const skills = state.unconfirmed || [];
   const numbers = state.changedNumbers || [];
+  const title = state.headlineTitle || '';
   const box = $('#additionsAlert');
-  box.hidden = !skills.length && !numbers.length;
+  box.hidden = !skills.length && !numbers.length && !title;
   if (box.hidden) return;
   setKids(box,
     h('strong', {}, 'Check these before you save:'),
+    title
+      ? h('div', { class: 'alert-item' },
+          'Your headline calls you ', h('strong', {}, title),
+          ', a title your original résumé doesn’t show. Use a title you’ve actually held, usually your current one.')
+      : null,
     skills.length
       ? h('div', { class: 'alert-item' },
           `Skills your original résumé doesn't mention and you didn't tick: ${skills.join(', ')}. `,

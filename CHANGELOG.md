@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+### Honesty
+
+- **Headline titles.** The tailored headline must name a title you've actually held, usually your current one, not the job you're applying for. Gemini is told so, and the **Check these before you save** panel flags any headline title your original résumé doesn't show.
+- **Example output fixed.** The README example's headline now reads "Data Analyst | SQL, Python, Tableau" instead of claiming "Senior Data Analyst".
+
 ## 1.1.0 (2026-11-24)
 
 Download **`Selvedge-Setup-1.1.0.exe`** below and run it. It upgrades an existing install in place, keeping your settings, key and saved applications.
